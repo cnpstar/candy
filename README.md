@@ -29,16 +29,14 @@ Windows masaüstünde (tarayıcı veya emülatör penceresi üzerinde) çalışa
 
 > Mimari analiz ve referans depo değerlendirmesi için [ARCHITECTURE_AND_ANALYSIS.md](ARCHITECTURE_AND_ANALYSIS.md) dosyasına bakın.
 
-## Kurulum (Windows)
+## Kurulum ve Çalıştırma (Windows)
+En kolay yöntem olarak **`run.bat`** dosyasına çift tıklayın; ilk çalıştırmada `.venv` sanal ortamını otomatik oluşturup `requirements.txt` paketlerini kurar ve uygulamayı başlatır.
+
+Manuel kurulum yapmak isterseniz:
 ```powershell
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-## Çalıştırma
-Tek tıkla başlatmak için `run.bat` dosyasına çift tıklayın veya:
-```powershell
 python app.py
 ```
 
