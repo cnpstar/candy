@@ -1,0 +1,22 @@
+# Reference repositories (read-only analysis, never commit or execute)
+_ref_repos/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Local debug, logs, and OS metadata
+debug_captures/
+*.log
+.DS_Store
+Thumbs.db
